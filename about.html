@@ -3,12 +3,97 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>About</title>
+  <title>Accelerated Sustainable Transformation</title>
   <link rel="stylesheet" href="styles.css" />
-  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      color: #444;
+    }
+
+    .about-section {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      max-width: 1200px;
+      margin: 50px auto;
+      padding: 0 20px;
+    }
+
+    .images-container {
+      position: relative;
+      width: 400px;
+      flex-shrink: 0;
+    }
+
+    .image-wrapper {
+      position: absolute;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    }
+
+    .image1 {
+      top: 0;
+      left: 0;
+      width: 200px;
+      height: auto;
+      z-index: 1;
+    }
+
+    .image2 {
+      top: 100px;
+      left: 100px;
+      width: 300px;
+      height: auto;
+      z-index: 2;
+    }
+
+    .images-container img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .content-container {
+      flex: 1;
+      min-width: 300px;
+      margin-left: 40px;
+    }
+
+    .section-title {
+      display: inline-block;
+      color: #0056ff;
+      font-weight: 600;
+      text-transform: uppercase;
+      font-size: 14px;
+      margin-bottom: 15px;
+    }
+
+    .headline {
+      font-size: 36px;
+      font-weight: 700;
+      color: #222;
+      margin: 0 0 20px 0;
+    }
+
+    .subtitle {
+      font-size: 22px;
+      color: #666;
+      margin-bottom: 20px;
+    }
+
+    .description {
+      font-size: 16px;
+      color: #555;
+    }
+  </style>
 </head>
 <body>
-  <div id="sidebar" class="sidebar">
+   <div id="sidebar" class="sidebar">
     <div class="sidebar-header">
       <h2><i class="fas fa-bars"></i> SideMenu</h2>
       <button class="close-btn" onclick="toggleSidebar()">×</button>
@@ -20,21 +105,31 @@
       <li><a href="services.html"><i class="fas fa-cogs"></i> Services</a></li>
       <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
     </ul>
-  </div>
-
-  <div class="main">
+  </div> 
+   <div class="main">
     <header>
       <button class="menu-toggle" onclick="toggleSidebar()">
         <i class="fas fa-bars"></i> Menu
       </button>
     </header>
-    <section class="hero">
-      <h1>About Page</h1>
-      <p>Welcome to the about page. Learn more about us here.</p>
-    </section>
-  </div>
-
-  <script src="script.js"></script>
+  <section class="about-section">
+    <div class="images-container">
+      <div class="image-wrapper image1">
+        <img src="https://t4.ftcdn.net/jpg/05/46/01/69/360_F_546016914_qE7KlgNMJCzFSueLhBZ1Qo7NbmIVfu9e.jpg" alt="Person working on laptop">
+      </div>
+      <div class="image-wrapper image2">
+        <img src="https://img.freepik.com/premium-photo/charming-asian-female-office-worker-working-laptop-computer-enjoying-drinking-coffee-modern-office_37714-763.jpg" alt="Woman with coffee working on laptop">
+      </div>
+    </div>
+    <div class="content-container">
+      <span class="section-title">ABOUT US</span>
+      <h1 class="headline">Accelerated Sustainable Transformation</h1>
+      <p class="subtitle">We help businesses transform to an innovative world</p>
+      <p class="description">
+        Founded in 2016 at Atlanta, S2 specializes in providing intelligent ERP solutions, next-gen SAP solutions and services including SAP Line of Business solutions (Ariba, SuccessFactors, Hybris, Concur and Fieldglass), S/4 HANA Migration, Finance, Business Intelligence, and Data Management.
+      </p>
+    </div>
+  </section>
+<script src="script.js"></script>
 </body>
 </html>
-
